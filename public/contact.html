@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact · Siddhant Singh</title>
+<meta name="description" content="Get in touch with Siddhant Singh.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<script src="/app.js" defer></script>
+</head>
+<body data-page="contact">
+<div class="wrap">
+<nav aria-label="Main"><a class="brand" href="/">Siddhant Singh</a><div class="links"><a href="/">Home</a><a href="/experience">Experience</a><a href="/projects">Projects</a><a href="/skills">Skills</a><a href="/contact" aria-current="page">Contact</a><button class="theme" id="theme" type="button" aria-label="Switch colour theme">Theme</button></div></nav>
+<h1 class="page">Contact</h1><p class="lede">Send a message and I’ll reply by email.</p>
+<form class="contact" id="contact-form">
+<input name="name" placeholder="Your name" aria-label="Your name" maxlength="100" required>
+<input name="email" type="email" placeholder="Your email" aria-label="Your email" maxlength="200" required>
+<textarea name="message" rows="5" placeholder="What would you like to talk about?" aria-label="Message" maxlength="3000" required></textarea>
+<input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="btn" type="submit">Send message</button><p class="status" id="status" role="status"></p></form>
+<p id="links"></p>
+<footer><span id="flinks"></span><span>© 2026 Siddhant Singh</span></footer>
+</div>
+</body>
+</html>

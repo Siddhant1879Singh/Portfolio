@@ -1,0 +1,29 @@
+[
+  {
+    "id": "oracle-agent-studio",
+    "org": "Oracle",
+    "role": "Software Engineering Intern, Agent Builder Platform (Fusion AI Agent Studio)",
+    "period": "May 2026 to June 2026",
+    "place": "Bengaluru, India",
+    "summary": "Worked on a platform that turns plain-language requests into governed AI agent workflows, and built the checks that keep them reliable.",
+    "bullets": [
+      "Contributed to a two-phase generation pipeline for an enterprise AI agent-building platform, translating natural-language requirements into governed agent workflows.",
+      "Designed a 4-stage validation framework for schema, tool contracts, routing topology and semantic scenarios; used SHA-256-hashed manifests for traceability and auditability.",
+      "Validated 125 test cases across 5 agent workflows integrating MCP tools with enterprise APIs; achieved 88% accuracy on intent classification and tool binding.",
+      "Led a team of 6 during the internship."
+    ],
+    "fact": { "big": "125", "small": "test cases across 5 agent workflows" }
+  },
+  {
+    "id": "oracle-rag-poc",
+    "org": "Oracle",
+    "role": "RAG proof-of-concept",
+    "period": "May 2026 to June 2026",
+    "place": "Bengaluru, India",
+    "summary": "A retrieval-augmented generation proof-of-concept over a large document set, used to compare retrieval approaches.",
+    "bullets": [
+      "Built a RAG proof-of-concept on 10,000+ documents, benchmarking BM25, dense and hierarchical retrieval approaches."
+    ],
+    "fact": { "big": "10,000+", "small": "documents, three retrieval approaches compared" }
+  }
+]

@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: siddhant-portfolio
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      # Optional: email delivery for the contact form via Resend (leave unset to just log messages)
+      - key: RESEND_API_KEY
+        sync: false
+      - key: CONTACT_TO
+        sync: false

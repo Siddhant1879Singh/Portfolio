@@ -1,0 +1,200 @@
+[
+  {
+    "id": "finvoice",
+    "title": "FinVoice: Agentic AI Finance Operations Assistant",
+    "status": "Personal project",
+    "stack": [
+      "Python",
+      "FastAPI",
+      "LangGraph",
+      "PostgreSQL",
+      "Redis",
+      "LiveKit"
+    ],
+    "summary": "A voice assistant for payment and invoice requests. Specialised agents coordinate the steps, and a person approves anything consequential.",
+    "bullets": [
+      "Developed a voice-enabled finance assistant that interprets payment and invoice requests, retrieves supporting records, and coordinates multi-step workflows through specialized LangGraph agents.",
+      "Implemented human approval checkpoints, policy-grounded responses, tool-call audit trails, and voice interaction with explicit confirmation before consequential actions.",
+      "Built an evaluation set for intent accuracy, tool-selection accuracy, task completion, response latency, and cost per workflow."
+    ],
+    "fact": {
+      "big": "Human-approved",
+      "small": "explicit confirmation before consequential actions"
+    },
+    "github": "https://github.com/Siddhant1879Singh/FinVoice-Agentic-AI-Finance-Operations-Assistant"
+  },
+  {
+    "id": "querypilot",
+    "title": "QueryPilot: Agentic Enterprise Text-to-SQL",
+    "status": "Personal project",
+    "stack": [
+      "Python",
+      "FastAPI",
+      "LangGraph",
+      "SQLGlot",
+      "PostgreSQL",
+      "Qdrant"
+    ],
+    "summary": "Turns analytics questions into SQL. It retrieves the relevant schemas and business definitions first, plans the query in stages, and runs it read-only.",
+    "bullets": [
+      "Developed a natural-language analytics system that retrieves relevant database schemas and business definitions before generating SQL for multi-table analytical questions.",
+      "Implemented staged query planning, SQL parsing and read-only execution, with bounded error diagnosis and self-correction for failed queries.",
+      "Designed benchmark experiments to compare direct generation, schema-aware retrieval, and agentic planning using execution accuracy, retrieval Recall@K, correction success, latency, and cost."
+    ],
+    "fact": {
+      "big": "3 approaches",
+      "small": "compared on execution accuracy and Recall@K"
+    },
+    "github": "https://github.com/Siddhant1879Singh/QueryPilot-Agentic-Enterprise-Text-to-SQL"
+  },
+  {
+    "id": "matchmind",
+    "title": "MatchMind: Agentic AI Job Recommendation and Personalization Engine",
+    "status": "Personal project",
+    "stack": [
+      "Python",
+      "FastAPI",
+      "LangGraph",
+      "PostgreSQL",
+      "pgvector",
+      "Sentence Transformers",
+      "Redis",
+      "Docker"
+    ],
+    "summary": "An agent that learns what a job seeker wants from conversation, then ranks jobs and explains each recommendation.",
+    "bullets": [
+      "Developed an LLM-powered agent that extracts structured job preferences, constraints and career goals from conversational interactions, maintaining personalized user profiles.",
+      "Implemented hybrid job retrieval using BM25 and dense embeddings with Reciprocal Rank Fusion (RRF), followed by cross-encoder reranking to identify relevant opportunities.",
+      "Built personalized recommendation explanations and a feedback loop to update user preferences, evaluating ranking quality using NDCG@10, Recall@K and MRR."
+    ],
+    "fact": {
+      "big": "RRF + rerank",
+      "small": "evaluated with NDCG@10, Recall@K and MRR"
+    },
+    "github": "https://github.com/Siddhant1879Singh/MatchMind-Agentic-AI-Job-Recommendation-Personalization-Engine"
+  },
+  {
+    "id": "jobstream",
+    "title": "JobStream: Scalable Job Ingestion and Semantic Search Engine",
+    "status": "Personal project",
+    "stack": [
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "pgvector",
+      "Redis",
+      "Celery",
+      "Docker"
+    ],
+    "summary": "A pipeline that collects job postings from several sources, cleans them, and makes them searchable by meaning.",
+    "bullets": [
+      "Engineered an automated job ingestion pipeline to collect, normalize and process job postings from multiple sources, with duplicate detection and incremental updates.",
+      "Implemented semantic search using Sentence Transformers and pgvector, combining vector similarity with PostgreSQL full-text search for efficient job discovery.",
+      "Developed asynchronous workers (Celery, Redis) for embedding generation and indexing, with caching, retry mechanisms and API-based search to support continuously updated job listings."
+    ],
+    "fact": {
+      "big": "Celery + Redis",
+      "small": "asynchronous embedding and indexing workers"
+    },
+    "github": "https://github.com/Siddhant1879Singh/JobStream-Scalable-Job-Ingestion-Semantic-Search-Engine"
+  },
+  {
+    "id": "documind",
+    "title": "DocuMind: Enterprise Knowledge Copilot with Trustworthy RAG",
+    "status": "Personal project",
+    "stack": [
+      "Python",
+      "LangGraph",
+      "FAISS",
+      "pgvector",
+      "Sentence Transformers",
+      "FastAPI",
+      "Docker"
+    ],
+    "summary": "A knowledge assistant that answers over 500+ pages and cites where each answer came from. It declines questions its documents can't support.",
+    "bullets": [
+      "Built a citation-grounded RAG assistant over 500+ pages using hybrid BM25 and dense retrieval with cross-encoder reranking, achieving 92% answer correctness and 94% citation accuracy on a 50-question LLM-as-judge benchmark.",
+      "Extended ingestion to unstructured PDFs and tickets alongside structured SQL sources, using pgvector for retrieval and S3-backed document storage.",
+      "Developed a LangGraph agent for multi-step query planning with prompt-injection safeguards, tool-call logging and refusal of unsupported questions; deployed through a containerized FastAPI service."
+    ],
+    "fact": {
+      "big": "94%",
+      "small": "citation accuracy on a 50-question benchmark"
+    },
+    "github": "https://github.com/Siddhant1879Singh/DocuMind"
+  },
+  {
+    "id": "fraud-detection",
+    "title": "Fraud Detection Service: Real-Time Transaction Scoring",
+    "status": "Personal project",
+    "stack": [
+      "Python",
+      "XGBoost",
+      "scikit-learn",
+      "SHAP",
+      "FastAPI",
+      "PostgreSQL",
+      "MLflow",
+      "Docker"
+    ],
+    "summary": "Scores transactions from the IEEE-CIS dataset and explains each score. Chronological splits keep future data out of training.",
+    "bullets": [
+      "Built an ML pipeline using the IEEE-CIS dataset (590,540 transactions; 20,663 fraud cases), joining transaction and identity data and using chronological splits to prevent leakage.",
+      "Engineered card-, device- and time-based features; compared XGBoost with logistic regression using PR-AUC and fraud recall to address class imbalance.",
+      "Packaged model inference as a Dockerized FastAPI service, with PostgreSQL persistence, SHAP explanations and MLflow experiment tracking for reproducibility."
+    ],
+    "fact": {
+      "big": "590,540",
+      "small": "transactions, 20,663 fraud cases"
+    },
+    "github": "https://github.com/Siddhant1879Singh/Fraud-Detection-Service"
+  },
+  {
+    "id": "credit-risk",
+    "title": "Explainable Credit Risk Assistant with Policy RAG",
+    "status": "Personal project",
+    "stack": [
+      "Python",
+      "scikit-learn",
+      "XGBoost",
+      "SHAP",
+      "FAISS",
+      "FastAPI",
+      "PostgreSQL"
+    ],
+    "summary": "Predicts credit risk, explains it with SHAP, and writes reviewer summaries that cite public lending policies.",
+    "bullets": [
+      "Trained logistic regression and XGBoost credit-risk models on the Give Me Some Credit dataset, achieving 0.87 ROC-AUC; evaluated probability calibration with the Brier score.",
+      "Explained predictions with SHAP and built RAG over public lending policies, producing reviewer summaries with risk estimates, feature contributions and policy citations.",
+      "Evaluated citation support (92%), calibration and subgroup error rates in a human-reviewed decision-support prototype."
+    ],
+    "fact": {
+      "big": "0.87",
+      "small": "ROC-AUC on Give Me Some Credit"
+    },
+    "github": "https://github.com/Siddhant1879Singh/Explainable-Credit-Risk-Assistent"
+  },
+  {
+    "id": "churn-uplift",
+    "title": "Churn Prediction and Uplift Modeling",
+    "status": "Personal project",
+    "stack": [
+      "Python",
+      "XGBoost",
+      "causalml",
+      "SHAP",
+      "Streamlit"
+    ],
+    "summary": "Predicts which customers will churn, then finds the ones a retention offer would actually change.",
+    "bullets": [
+      "Built a churn model (XGBoost) handling class imbalance via SMOTE/class weighting, achieving 87% ROC-AUC.",
+      "Implemented a T-learner uplift model (causalml) to identify customers most responsive to retention offers, separating Persuadables from Sure Things, Lost Causes, and Do-Not-Disturbs.",
+      "Evaluated targeting via Qini curve (34% ROI gain over probability-based targeting); explained predictions with SHAP in a Streamlit dashboard."
+    ],
+    "fact": {
+      "big": "34%",
+      "small": "ROI gain over probability-based targeting"
+    },
+    "github": "https://github.com/Siddhant1879Singh/Churn-Prediction-Uplift-Modelling"
+  }
+]

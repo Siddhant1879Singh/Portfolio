@@ -1,0 +1,18 @@
+{
+  "name": "Siddhant Singh",
+  "tagline": "I build ML systems that cite their sources.",
+  "about": "I'm a Computer Science student at NIT Warangal (CGPA 8.17). I build retrieval, agent and machine-learning systems and measure them with real metrics, from enterprise agent workflows at Oracle to fraud and credit-risk models.",
+  "email": "siddhant1879@gmail.com",
+  "github": "https://github.com/Siddhant1879Singh",
+  "linkedin": "https://www.linkedin.com/in/siddhant1879singh/",
+  "education": [
+    "B.Tech in Computer Science and Engineering, National Institute of Technology, Warangal, CGPA 8.17 (2023 to present)",
+    "Delhi Public School, Bhilai (CBSE): Class 12 90.0% (2023), Class 10 90.0% (2021)"
+  ],
+  "achievements": [
+    "JEE Main AIR 1879 and JEE Advanced AIR 4808 (2023)",
+    "Runner-up, Noobathon Web Development Hackathon, Technozion, NIT Warangal (2024)",
+    "Founder, EmployU (2025): conceptualized and pitched a startup for student employment",
+    "Project Lead, Oracle internship (2026): led a team of 6"
+  ]
+}

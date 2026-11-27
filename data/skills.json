@@ -1,0 +1,8 @@
+[
+  { "name": "Languages", "items": ["Python", "C++", "Java", "JavaScript", "SQL"] },
+  { "name": "GenAI and LLMs", "items": ["RAG", "LangChain", "LangGraph", "MCP", "prompt engineering", "embeddings", "hybrid retrieval", "reranking", "LLM evaluation"] },
+  { "name": "Machine learning", "items": ["scikit-learn", "XGBoost", "Pandas", "NumPy", "SHAP", "MLflow"] },
+  { "name": "Backend and data", "items": ["FastAPI", "REST APIs", "Node.js", "Express.js", "PostgreSQL", "pgvector", "Redis", "Celery", "Qdrant", "MongoDB", "MySQL"] },
+  { "name": "Tools and cloud", "items": ["Docker", "Git", "GitHub", "AWS"] },
+  { "name": "CS fundamentals", "items": ["Data Structures and Algorithms", "OOP", "DBMS", "Operating Systems", "Computer Networks"] }
+]
